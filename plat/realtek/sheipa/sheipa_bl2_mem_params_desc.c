@@ -134,7 +134,7 @@ static bl_mem_params_node_t bl2_mem_params_descs[] = {
 	  SET_STATIC_PARAM_HEAD(image_info, PARAM_EP, VERSION_2, image_info_t,
 				IMAGE_ATTRIB_SKIP_LOADING),
 # else /* PRELOADED_BL33_BASE */
-	  .ep_info.pc = NS_IMAGE_OFFSET,
+	  .ep_info.pc = NS_ENTRY_BASE,
 
 	  SET_STATIC_PARAM_HEAD(image_info, PARAM_EP, VERSION_2, image_info_t,
 				0),

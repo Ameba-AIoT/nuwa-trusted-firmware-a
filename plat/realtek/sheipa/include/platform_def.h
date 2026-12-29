@@ -226,6 +226,15 @@
 #define NS_IMAGE_OFFSET			NS_DRAM0_BASE
 #define NS_IMAGE_MAX_SIZE		NS_DRAM0_SIZE
 
+/* Range of the non-secure entry points */
+#ifdef CONFIG_IMG2_FLASH
+#define NS_ENTRY_BASE			UL(0x0E000020)
+#define NS_ENTRY_SIZE			(UL(0x0E001000) - NS_ENTRY_BASE)
+#else
+#define NS_ENTRY_BASE			NS_DRAM0_BASE
+#define NS_ENTRY_SIZE			NS_DRAM0_SIZE
+#endif
+
 #define PLAT_PHY_ADDR_SPACE_SIZE	(1ull << 32)
 #define PLAT_VIRT_ADDR_SPACE_SIZE	(1ull << 32)
 #define MAX_MMAP_REGIONS		16

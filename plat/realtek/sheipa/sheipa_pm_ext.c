@@ -8,14 +8,14 @@
 #include <platform_def.h>
 
 
-unsigned int plat_sheipa_pm_get_ns_dram0_base(void)
+unsigned int plat_sheipa_pm_get_ns_entry_base(void)
 {
-	return NS_DRAM0_BASE;
+	return NS_ENTRY_BASE;
 }
 
-unsigned int plat_sheipa_pm_get_ns_dram0_size(void)
+unsigned int plat_sheipa_pm_get_ns_entry_size(void)
 {
-	return NS_DRAM0_SIZE;
+	return NS_ENTRY_SIZE;
 }
 
 unsigned int plat_sheipa_pm_get_trusted_mailbox_base(void)
